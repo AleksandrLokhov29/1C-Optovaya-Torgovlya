@@ -10,4 +10,6 @@
   <content>Report.Продажи</content>
   <content>AccumulationRegister.Продажи</content>
   <content>AccumulationRegister.ОстаткиТоваров</content>
+  <subsystems>Документы</subsystems>
+  <subsystems>Справочники</subsystems>
 </mdclass:Subsystem>
