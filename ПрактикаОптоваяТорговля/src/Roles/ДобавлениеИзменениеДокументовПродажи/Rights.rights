@@ -901,6 +901,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.Продажа.Command.Печать</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Subsystem.НСИ</name>
 		<right>
 			<name>View</name>

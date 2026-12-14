@@ -330,4 +330,27 @@
     </attributes>
     <lineNumberLength>9</lineNumberLength>
   </tabularSections>
+  <templates uuid="2b143e08-28c1-4969-bead-045224c6751c">
+    <name>ПечатьДокументаПродажа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печать документа продажа</value>
+    </synonym>
+  </templates>
+  <commands uuid="ecb1f31f-41f6-4a2e-a781-d2ce91481e83">
+    <name>Печать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Распечатать документ</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.Продажа</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>Auto</representation>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.Print</picture>
+    </picture>
+  </commands>
 </mdclass:Document>
