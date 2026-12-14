@@ -13,4 +13,6 @@
   <content>Catalog.Организации</content>
   <content>Document.Покупка</content>
   <content>AccumulationRegister.ОстаткиТоваров</content>
+  <content>Document.ПоступлениеНаРасчетныйСчет</content>
+  <content>Document.СписаниеСРасчетногоСчета</content>
 </mdclass:Subsystem>

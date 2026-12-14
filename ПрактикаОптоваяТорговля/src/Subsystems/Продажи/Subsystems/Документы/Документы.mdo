@@ -8,5 +8,7 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>Document.Продажа</content>
+  <content>Document.СписаниеСРасчетногоСчета</content>
+  <content>Document.ПоступлениеНаРасчетныйСчет</content>
   <parentSubsystem>Subsystem.Продажи</parentSubsystem>
 </mdclass:Subsystem>
