@@ -117,10 +117,10 @@
   <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.Номенклатура.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="517e1a1b-60b1-4513-9322-aa473384e3d0">
-    <name>Цена</name>
+    <name>УдалитьЦена</name>
     <synonym>
       <key>ru</key>
-      <value>Цена</value>
+      <value>Удалить цена</value>
     </synonym>
     <type>
       <types>Number</types>

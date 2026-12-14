@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="112f60ad-bde3-4480-8e5e-d64d659b89d6">
+  <producedTypes>
+    <objectType typeId="6750482d-be43-4730-94f0-c93bcb631bcd" valueTypeId="f2181314-5930-4cbc-9833-49008f01f1b9"/>
+    <managerType typeId="f4740fea-21cb-4144-90bf-6543e9eec7b8" valueTypeId="4d75140f-7837-4026-b2db-95ac7b018cdd"/>
+  </producedTypes>
+  <name>ПереносЦенИзСправочника</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перенос цен из справочника</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПереносЦенИзСправочника.Form.Форма</defaultForm>
+  <forms uuid="4fdf68a7-a5f0-4801-bcf7-7d430a7d2237">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
