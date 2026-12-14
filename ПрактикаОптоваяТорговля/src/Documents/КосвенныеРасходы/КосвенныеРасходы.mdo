@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd4ab46d-c1cf-423e-a781-0173309705f7">
+  <producedTypes>
+    <objectType typeId="0e96dc25-58b5-488f-b2ce-880d656d936c" valueTypeId="b5a841ea-cc78-4882-ba2c-a4c2a07af68c"/>
+    <refType typeId="29ed6ff8-5953-4d74-bf16-964873324a15" valueTypeId="a7242c93-75c8-478f-904f-bc63cb725357"/>
+    <selectionType typeId="67ff7e4f-e17c-417f-abb8-21c5eff5b9ef" valueTypeId="d374768f-e002-4a3d-aa5f-6d72e72ad7b6"/>
+    <listType typeId="3c19edd7-34ed-4b4d-bb99-8102352c5db4" valueTypeId="53ba6bad-7579-4781-abdb-ae57bf00a77a"/>
+    <managerType typeId="9b29f7cc-02c4-4550-a50e-1387afd7cd1d" valueTypeId="add71224-2e81-43c9-a976-b1aebcbdd964"/>
+  </producedTypes>
+  <name>КосвенныеРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Косвенные расходы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КосвенныеРасходы.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Косвенные расходы</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.КосвенныеРасходы.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.КосвенныеРасходы</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="925db2cb-f7f9-482c-a1ae-3b679ff66f2d">
+    <name>Месяц</name>
+    <synonym>
+      <key>ru</key>
+      <value>Месяц</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="7fb889d9-4a69-47d0-a683-b0ae87742a36">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="c6c86cd3-aecb-46ab-958b-24e9dc2d8dbd">
+    <producedTypes>
+      <objectType typeId="4f07a22f-e179-4e59-9f91-dd539032e454" valueTypeId="fa641588-371f-4dd1-8edd-7aaa2bb85167"/>
+      <rowType typeId="0120af05-7e32-4527-8f80-28efeb2ff66f" valueTypeId="43258f71-44bc-4f52-8c67-7c8ddccb0907"/>
+    </producedTypes>
+    <name>СписокРасходов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список расходов</value>
+    </synonym>
+    <attributes uuid="dc236d53-8233-4b02-a64e-dd2ab0c21a18">
+      <name>СтатьяРасходов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статья расходов</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СтатьиРасходов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1c6531e0-f3c8-440b-b3d6-619b79613c9b">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>16</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>

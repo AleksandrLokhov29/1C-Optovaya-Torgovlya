@@ -15,4 +15,8 @@
   <content>Document.УстановкаЦен</content>
   <content>DataProcessor.ПереносЦенИзСправочника</content>
   <content>InformationRegister.ЦеныНоменклатуры</content>
+  <content>Document.КосвенныеРасходы</content>
+  <content>Report.ЧистаяПрибыль</content>
+  <content>Catalog.СтатьиРасходов</content>
+  <content>Report.АктСверки</content>
 </mdclass:Subsystem>

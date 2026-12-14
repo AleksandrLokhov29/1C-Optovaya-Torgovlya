@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d585c36c-0371-4238-938d-48d2dda7f1be">
+  <producedTypes>
+    <objectType typeId="c195905d-91f1-48d0-8706-cbe7ddd4268c" valueTypeId="9edf47fb-48a3-412a-bc31-fe46bed8dbcd"/>
+    <managerType typeId="3cafe9d2-9927-44a7-8c88-e2c164b46a05" valueTypeId="9958b264-b30f-480b-9266-edd2aa9a40a4"/>
+  </producedTypes>
+  <name>ЧистаяПрибыль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чистая прибыль</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ЧистаяПрибыль.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="3678b44b-370e-4d41-be4b-61d6ea101f3d">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
