@@ -27,8 +27,6 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
-  <defaultObjectForm>Document.ПоступлениеНаРасчетныйСчет.Form.Документ</defaultObjectForm>
-  <defaultListForm>Document.ПоступлениеНаРасчетныйСчет.Form.Список</defaultListForm>
   <registerRecords>AccumulationRegister.ВзаиморасчётыСПоставщиками</registerRecords>
   <registerRecords>AccumulationRegister.ВзаиморасчётыСПокупателями</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>

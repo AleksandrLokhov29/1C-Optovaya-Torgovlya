@@ -60,6 +60,7 @@
   <roles>Role.СохранениеДанныхВывод</roles>
   <roles>Role.ЧтениеНСИ</roles>
   <commonModules>CommonModule.Пользователи</commonModules>
+  <commonModules>CommonModule.ПреобразованиеДанных</commonModules>
   <commonModules>CommonModule.РаботаСЦенами</commonModules>
   <functionalOptions>FunctionalOption.ПоказыватьСклады</functionalOptions>
   <constants>Constant.УчетПоСкладам</constants>
@@ -82,6 +83,8 @@
   <reports>Report.Продажи</reports>
   <reports>Report.ЧистаяПрибыль</reports>
   <reports>Report.АктСверки</reports>
+  <dataProcessors>DataProcessor.ЗагрузкаДоговоровИзExcel</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаКосвенныхРасходовИзXML</dataProcessors>
   <dataProcessors>DataProcessor.ПереносЦенИзСправочника</dataProcessors>
   <informationRegisters>InformationRegister.ЦеныНоменклатуры</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателями</accumulationRegisters>

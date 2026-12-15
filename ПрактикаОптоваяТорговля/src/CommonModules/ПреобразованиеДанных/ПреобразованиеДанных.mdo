@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c3a5719-a13c-444d-8bd9-56b44de7dc0e">
+  <name>ПреобразованиеДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Преобразование данных</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

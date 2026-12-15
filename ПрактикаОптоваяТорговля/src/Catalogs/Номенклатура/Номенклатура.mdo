@@ -120,7 +120,7 @@
     <name>УдалитьЦена</name>
     <synonym>
       <key>ru</key>
-      <value>Удалить цена</value>
+      <value>Цена</value>
     </synonym>
     <type>
       <types>Number</types>
