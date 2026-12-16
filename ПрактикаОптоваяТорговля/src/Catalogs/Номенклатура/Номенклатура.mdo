@@ -116,6 +116,7 @@
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.Номенклатура.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.Номенклатура.Form.ФормаПодбора</defaultListForm>
   <attributes uuid="517e1a1b-60b1-4513-9322-aa473384e3d0">
     <name>УдалитьЦена</name>
     <synonym>
@@ -156,6 +157,15 @@
     <synonym>
       <key>ru</key>
       <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="eb628d3f-519f-47e9-8815-223d946e8ee0">
+    <name>ФормаПодбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подбор номенклатуры</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>

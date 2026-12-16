@@ -11,4 +11,5 @@
   <content>Constant.УчетПоСкладам</content>
   <content>DataProcessor.ЗагрузкаДоговоровИзExcel</content>
   <content>DataProcessor.ЗагрузкаКосвенныхРасходовИзXML</content>
+  <content>DataProcessor.ЗагрузкаКосвенныхРасходовИзXMLФон</content>
 </mdclass:Subsystem>

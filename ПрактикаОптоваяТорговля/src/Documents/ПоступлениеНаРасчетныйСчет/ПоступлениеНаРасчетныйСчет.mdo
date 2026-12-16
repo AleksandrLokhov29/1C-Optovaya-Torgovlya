@@ -15,6 +15,7 @@
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Document.ПоступлениеНаРасчетныйСчет.StandardAttribute.Number</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <basedOn>Document.Продажа</basedOn>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
@@ -27,6 +28,8 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ПоступлениеНаРасчетныйСчет.Form.Документ</defaultObjectForm>
+  <defaultListForm>Document.ПоступлениеНаРасчетныйСчет.Form.Список</defaultListForm>
   <registerRecords>AccumulationRegister.ВзаиморасчётыСПоставщиками</registerRecords>
   <registerRecords>AccumulationRegister.ВзаиморасчётыСПокупателями</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
@@ -105,7 +108,7 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <forms uuid="24826427-d591-4f8e-84e9-c80f4e56d925">
+  <forms uuid="096f9239-0d77-45c4-ae71-1e4e3dd9c1bc">
     <name>Документ</name>
     <synonym>
       <key>ru</key>
@@ -114,7 +117,7 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
-  <forms uuid="deceb416-dc19-4952-9df0-9fc8f5fa8850">
+  <forms uuid="96de857f-49ac-4da5-b696-247f08a61eb9">
     <name>Список</name>
     <synonym>
       <key>ru</key>
